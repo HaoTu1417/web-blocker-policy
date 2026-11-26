@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Focus Blocker – Support</title>
+<meta name="description" content="Help and support for Focus Blocker, the Safari extension that blocks distracting websites." />
+<style>
+  :root {
+    --bg: #0b0b1e; --card: rgba(255,255,255,.05); --border: rgba(255,255,255,.10);
+    --text: #f4f4ff; --muted: #a3a5cc; --accent: #7c5cff; --accent-2: #4f8bff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; color: var(--text); line-height: 1.6;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    background: radial-gradient(80% 60% at 10% 0%, #1d1656 0%, var(--bg) 60%) fixed, var(--bg);
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 56px 20px 72px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 36px; }
+  .logo { width: 64px; height: 64px; flex: none; }
+  h1 { font-size: 30px; margin: 0; letter-spacing: .2px; }
+  header p { margin: 2px 0 0; color: var(--muted); }
+  h2 { font-size: 20px; margin: 0 0 14px; }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 20px;
+    padding: 24px 26px; margin-bottom: 18px;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.06), 0 16px 40px rgba(0,0,0,.3);
+  }
+  ol, ul { margin: 0; padding-left: 22px; }
+  li { margin: 6px 0; }
+  details { border-top: 1px solid var(--border); padding: 12px 0; }
+  details:first-of-type { border-top: none; padding-top: 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { margin: 8px 0 0; color: var(--muted); }
+  a { color: #b9a8ff; }
+  .btn {
+    display: inline-block; margin-top: 6px; padding: 12px 22px; border-radius: 12px;
+    color: #fff; text-decoration: none; font-weight: 600;
+    background: linear-gradient(135deg, var(--accent-2), var(--accent));
+    box-shadow: 0 10px 28px rgba(124,92,255,.45);
+  }
+  .muted { color: var(--muted); }
+  code { background: rgba(255,255,255,.08); padding: 1px 6px; border-radius: 6px; font-size: .95em; }
+  footer { margin-top: 36px; font-size: 13px; color: var(--muted); text-align: center; }
+  .lang { float: right; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="lang" href="#vi">Tiếng Việt ↓</a>
+  <header>
+    <svg class="logo" viewBox="100 100 824 824" aria-hidden="true">
+      <defs>
+        <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366F1"/><stop offset="1" stop-color="#4C1D95"/></linearGradient>
+        <mask id="cut"><rect width="1024" height="1024" fill="#fff"/><line x1="290" y1="734" x2="734" y2="290" stroke="#000" stroke-width="120" stroke-linecap="round"/></mask>
+      </defs>
+      <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/>
+      <g mask="url(#cut)" fill="#fff"><circle cx="512" cy="512" r="250" fill="none" stroke="#fff" stroke-width="64"/><circle cx="512" cy="512" r="82"/></g>
+      <line x1="322" y1="702" x2="702" y2="322" stroke="#fff" stroke-width="56" stroke-linecap="round"/>
+    </svg>
+    <div>
+      <h1>Focus Blocker Support</h1>
+      <p>Block distracting websites in Safari and stay on task.</p>
+    </div>
+  </header>
+
+  <section class="card">
+    <h2>Getting started</h2>
+    <ol>
+      <li>Open the <strong>Focus Blocker</strong> app and click <strong>Open Safari Settings</strong>.</li>
+      <li>In <strong>Safari › Settings › Extensions</strong>, tick <strong>Focus Blocker</strong>.</li>
+      <li>Allow it on <strong>All Websites</strong> so it can block the sites you choose.</li>
+      <li>Click the Focus Blocker icon in the Safari toolbar, type a domain (e.g. <code>facebook.com</code>) and press <strong>Add</strong>.</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2>Frequently asked questions</h2>
+    <details>
+      <summary>I can't see the Focus Blocker icon in Safari.</summary>
+      <p>Make sure the extension is enabled in Safari › Settings › Extensions. If it is enabled but hidden, right-click the Safari toolbar, choose <em>Customize Toolbar</em> and drag the Focus Blocker icon onto it.</p>
+    </details>
+    <details>
+      <summary>A site I added is not being blocked.</summary>
+      <p>Check that Focus Blocker is allowed on that website (Safari › Settings › Websites › Focus Blocker). Then reload the tab. Enter only the domain, for example <code>youtube.com</code>; subdomains such as <code>m.youtube.com</code> are covered automatically.</p>
+    </details>
+    <details>
+      <summary>How does "Allow access for N minutes" work?</summary>
+      <p>After you choose to continue to a blocked site, it stays open for the number of minutes you set. When the time is up, the countdown appears again. Set it to 0 for no time limit.</p>
+    </details>
+    <details>
+      <summary>How do I remove or edit a blocked site?</summary>
+      <p>Open the toolbar popup. Click a site name to edit it, or hover over it and click ✕ to remove it.</p>
+    </details>
+    <details>
+      <summary>Why does Focus Blocker need access to all websites?</summary>
+      <p>Safari requires this permission so the extension can check whether the page you open is on your block list. Focus Blocker never reads page content, tracks your browsing or sends any data anywhere.</p>
+    </details>
+    <details>
+      <summary>Does Focus Blocker collect my data?</summary>
+      <p>No. Your block list is stored locally in Safari on your Mac. There is no account, analytics or tracking.</p>
+    </details>
+    <details>
+      <summary>Which macOS and Safari versions are supported?</summary>
+      <p>macOS 13 Ventura or later with Safari 16 or later.</p>
+    </details>
+  </section>
+
+  <section class="card">
+    <h2>Contact us</h2>
+    <p class="muted">Still need help, found a bug or have a feature idea? We usually reply within 2 business days.</p>
+    <a class="btn" href="mailto:support@example.com?subject=Focus%20Blocker%20Support">Email support</a>
+  </section>
+
+  <section class="card" id="vi" lang="vi">
+    <h2>Hỗ trợ bằng tiếng Việt</h2>
+    <ol>
+      <li>Mở app <strong>Focus Blocker</strong>, bấm <strong>Open Safari Settings</strong>.</li>
+      <li>Vào <strong>Safari › Cài đặt › Tiện ích mở rộng</strong>, tick <strong>Focus Blocker</strong> và cho phép trên <strong>Tất cả trang web</strong>.</li>
+      <li>Bấm biểu tượng Focus Blocker trên thanh công cụ, nhập tên miền (vd: <code>facebook.com</code>) rồi bấm <strong>Thêm</strong>.</li>
+    </ol>
+    <p class="muted">Focus Blocker không thu thập dữ liệu. Danh sách chặn chỉ lưu trên máy của bạn. Cần hỗ trợ thêm, vui lòng gửi email cho chúng tôi theo nút ở trên.</p>
+  </section>
+
+  <footer>© 2026 WINNER DEVELOPMENT INVESTMENT COMPANY LIMITED · <a href="PRIVACY_POLICY_URL">Privacy Policy</a></footer>
+</div>
+</body>
+</html>
